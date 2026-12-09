@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "downloadUrl": "https://github.com/mustafavip98-boop/Cflix-Downloads/releases/download/v1.0.4/app-release.apk",
-  "releaseNotes": "تحديث CifliX v1.0.4 مع تحسينات وإصلاحات مع الحفاظ على بيانات المستخدم.",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "downloadUrl": "https://github.com/mustafavip98-boop/Cflix-Downloads/releases/download/v1.0.5/app-release.apk",
+  "releaseNotes": "تحديث CifliX v1.0.5 مع تحسينات وإصلاحات مع الحفاظ على بيانات المستخدم.",
   "mandatory": false,
-  "sha256": "eb3051bd4a704d8b0b0a7324869292e31fcd4fb2adc6bc5cfed23891bfab5224"
+  "sha256": "c6db66021eea3ea9585db903813994d1756e6a1255f21773a7dfb7daa4f773ce"
 }
